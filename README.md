@@ -24,6 +24,7 @@ Exploring the Dashboard
 
 I started with an overall view of the business to understand its sales performance and order trends.
 
+https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/f9b6fec5d84a573026f036f25a8e356ff9287b46/Executive_Overview.png
 
 This page includes:
 
