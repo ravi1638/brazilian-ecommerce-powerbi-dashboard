@@ -24,7 +24,7 @@ Exploring the Dashboard
 
 I started with an overall view of the business to understand its sales performance and order trends.
 
-https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/f9b6fec5d84a573026f036f25a8e356ff9287b46/Executive_Overview.png
+[Executive Overview](Executive_Overview.png)
 
 This page includes:
 
@@ -44,7 +44,7 @@ I also explored monthly revenue trends, top-performing product categories, order
 
 For this page, I focused on understanding customer purchasing behaviour and identifying the difference between one-time and repeat customers.
 
-
+[Customer Analytics](./Customer_Analytics.png)
 
 The analysis includes:
 
@@ -62,7 +62,7 @@ I also looked at customer distribution across states and how customer acquisitio
 
 Here, I explored which products, categories, and sellers contribute to the business's overall revenue.
 
-
+[Product & Seller Performance](./Product_Seller_Performance.png)
 
 The page highlights:
 
@@ -80,7 +80,7 @@ I included visuals to identify top-performing products, compare seller revenue c
 
 For the final page, I shifted my focus from sales to the customer experience, particularly delivery performance and customer reviews.
 
-
+[Delivery & Business Insights](./Delivery_Business_Insights.png)
 
 The analysis covers:
 
