@@ -1,128 +1,133 @@
-# Brazilian E-Commerce Sales & Customer Analytics Dashboard
+**Brazilian E-Commerce Data Analysis | Power BI**
 
-## Project Overview
+About the Project
 
-This project showcases an interactive Power BI dashboard built using the Olist Brazilian E-Commerce dataset. It provides actionable insights into sales performance, customer behavior, product performance, seller performance, and delivery operations through interactive visualizations and key performance indicators (KPIs).
----
+I worked on this project to explore the Brazilian E-Commerce dataset from Olist and understand how an e-commerce business performs across different areas.
 
-## Business Objective
+Rather than looking at sales numbers alone, I wanted to explore the bigger picture: How are sales performing? Who are the customers? Which products and sellers contribute the most revenue? And how does delivery performance relate to customer satisfaction?
 
-To analyze e-commerce business performance by answering key business questions related to:
+To answer these questions, I used Power BI to build an interactive dashboard with four pages, each focusing on a different part of the business.
 
-- Sales Performance
-- Customer Behavior
-- Product Performance
-- Seller Performance
-- Order & Delivery Performance
----
-## Tools & Technologies
+The analysis covers approximately 100K orders from 2016 to 2018.
 
-- Power BI Desktop
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modeling
----
+Tools I Used
 
-## Dashboard Pages
+Power BI Desktop – To build the interactive dashboards and visualizations.
 
-### Executive Dashboard
-- Revenue Overview
-- Orders Overview
-- Customer Overview
-- Products Sold
-- Average Review Score
-- Monthly Order Trend
+Power Query – To clean and transform the raw data.
 
-![Executive Dashboard](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/63c68998843e5e4f728d3b300f61b59b953741d2/Executive-Dashboard.png)
----
+DAX – To create calculated measures, KPIs, and business metrics.
 
-### Customer Analysis
+Exploring the Dashboard
 
-Analyzes customer behavior, acquisition, spending patterns, and geographic distribution.
+1. Executive Overview
 
-**Features**
-- Total Customers
-- Repeat Customers
-- Average Spend per Customer
-- Customer Acquisition Trend
-- Top Cities by Customers
-- Revenue by Customer State
-- Customer Distribution
+I started with an overall view of the business to understand its sales performance and order trends.
 
-![Customer Analysis](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/23746e10a2ad460f8e8ec94a7e33c9120e916757/Customer%20Analysis.png)
----
 
-### Product & Seller Analysis
 
-Provides insights into product performance and seller distribution.
+This page includes:
 
-**Features**
-- Total Sellers
-- Revenue per Seller
-- Top Product Categories by Revenue
-- Orders by Seller State
-- Average Freight Cost by Product Category
+Total Revenue
 
-![Product & Seller Analysis](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/147d19061fe4045e033eb1a878868ecc526d6391/Product%20%26%20Seller%20Analysis.png)
----
+Total Orders
 
-### Order & Delivery Analysis
+Total Customers
 
-Analyzes order fulfillment, delivery performance, and payment methods.
+Average Order Value
 
-**Features**
-- Average Delivery Time
-- Delivered Orders
-- Average Freight Cost
-- Orders by Payment Type
-- Average Delivery Time by State
+Total Items Sold
 
-![Order & Delivery Analysis](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/d331bed4f25823ea54b19c4564cef7978c768424/Order%20%26%20Delivery%20Analysis.png)
----
+I also explored monthly revenue trends, top-performing product categories, order distribution across states, and order statuses.
 
-## Key Performance Indicators (KPIs)
+2. Customer Analytics
 
-- Total Revenue
-- Total Orders
-- Total Customers
-- Products Sold
-- Average Review Score
-- Repeat Customers
-- Average Spend per Customer
-- Total Sellers
-- Revenue per Seller
-- Average Delivery Time
-- Delivered Orders
-- Average Freight Cost
----
+For this page, I focused on understanding customer purchasing behaviour and identifying the difference between one-time and repeat customers.
 
-## Dataset
 
-**Olist Brazilian E-Commerce Public Dataset**
 
-The dataset contains information related to:
-- Customers
-- Orders
-- Products
-- Sellers
-- Payments
-- Reviews
-- Deliveries
----
+The analysis includes:
 
-## Skills Demonstrated
+Total Unique Customers
 
-- Data Cleaning
-- Data Transformation
-- Data Modeling
-- DAX Calculations
-- Dashboard Design
-- Data Visualization
-- Business Intelligence
-- Business Insight Generation
----
+Repeat Customers
 
-## Developed By
+Repeat Customer Rate
 
-Raviteja Singavarapu
+Average Orders per Customer
 
+I also looked at customer distribution across states and how customer acquisition changed over time.
+
+3. Product & Seller Performance
+
+Here, I explored which products, categories, and sellers contribute to the business's overall revenue.
+
+
+
+The page highlights:
+
+Total Products
+
+Total Sellers
+
+Top Category Revenue
+
+Average Items per Order
+
+I included visuals to identify top-performing products, compare seller revenue contributions, and understand product category performance.
+
+4. Delivery & Business Insights
+
+For the final page, I shifted my focus from sales to the customer experience, particularly delivery performance and customer reviews.
+
+
+
+The analysis covers:
+
+Total Delivered Orders
+
+On-Time Delivery Rate
+
+Average Delivery Time
+
+Average Review Score
+
+I also compared customer review scores for on-time and late deliveries, explored delivery times across states, and tracked average delivery time month by month.
+
+Some Interesting Findings
+
+While exploring the data, I came across a few interesting observations:
+
+The business generated approximately R$16.01 million in product revenue.
+
+Repeat customers represented approximately 3.12% of unique customers.
+
+Around 91.89% of delivered orders reached customers on or before the estimated delivery date.
+
+The average delivery time was approximately 12.50 days.
+
+The overall average customer review score was approximately 4.09 out of 5.
+
+Orders delivered on time had an average review score of 4.3, compared with 2.6 for late deliveries.
+
+One finding that stood out to me was the difference in review scores between on-time and late deliveries. It suggests that delivery experience is closely associated with customer satisfaction.
+
+Dataset
+
+I used the Brazilian E-Commerce Public Dataset by Olist, available on Kaggle.
+
+The dataset contains information about orders, customers, products, sellers, payments, reviews, and delivery details.
+
+Project Files
+
+[Download Power BI Dashboard (.pbix)](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/raw/refs/heads/main/Brazilian%20E-Commerce%20Sales%20%26%20Customer%20Analytics%20Dashboard%20-%20Copy.pbix) – Complete Power BI dashboard.
+
+Dashboard screenshots – Images of all four report pages.
+
+What I Learned
+
+Working on this project helped me improve my understanding of data cleaning, data modelling, DAX calculations, and dashboard development.
+
+More importantly, it helped me look beyond individual metrics and think about what the numbers actually tell us about a business.
+
+This project was a good opportunity to apply my Power BI skills to a real-world business dataset and turn raw data into meaningful insights.
