@@ -25,7 +25,6 @@ Exploring the Dashboard
 I started with an overall view of the business to understand its sales performance and order trends.
 
 
-
 This page includes:
 
 Total Revenue
