@@ -120,7 +120,7 @@ The dataset contains information about orders, customers, products, sellers, pay
 
 Project Files
 
-Brazilian_Ecommerce_Dashboard.pbix – Complete Power BI dashboard.
+[Brazilian_Ecommerce_Dashboard.pbix](https://github.com/ravi1638/brazilian-ecommerce-powerbi-dashboard/blob/main/Brazilian%20E-Commerce%20Sales%20%26%20Customer%20Analytics%20Dashboard%20-%20Copy.pbix) – Complete Power BI dashboard.
 
 Dashboard screenshots – Images of all four report pages.
 
